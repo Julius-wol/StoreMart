@@ -9,7 +9,7 @@
         "img": "/img/picture1.jpg",
         "category": "Meat",
         "price": 71240,
-        "stock": 19
+        "stock": 16
       },
       {
         "id": 2,
@@ -17,7 +17,7 @@
         "img": "/img/picture2.jpg",
         "category": "Fish",
         "price": 66600,
-        "stock": 14
+        "stock": 12
       },
       {
         "id": 3,
